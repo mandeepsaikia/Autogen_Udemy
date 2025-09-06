@@ -1,0 +1,10 @@
+This is some line, bla bla..
+This another bla bla..
+
+messages=[TextMessage(id='38ea1876-eb8a-41b4-859d-90e60e7dfa3d', source='user', models_usage=None, metadata={}, 
+created_at=datetime.datetime(2025, 8, 18, 23, 39, 4, 750730, tzinfo=datetime.timezone.utc), content='Give a fun fact about space?',
+ type='TextMessage'), TextMessage(id='1a02c170-70b4-4570-a51e-d6baa2ac6845', source='MySimpleAgent', models_usage=RequestUsage(prompt_tokens=485, 
+ completion_tokens=73), metadata={}, created_at=datetime.datetime(2025, 8, 18, 23, 39, 6, 711780, tzinfo=datetime.timezone.utc), 
+ content="A fun fact about space is that outer space isn't completely empty. It's filled with a very sparse amount of particles like hydrogen and helium atoms, 
+ electromagnetic radiation, and cosmic dust. This is known as the interstellar medium. Despite being nearly a perfect vacuum compared to conditions on Earth, 
+outer space can still carry phenomena like light and sound waves across vast distances. TERMINATE", type='TextMessage')] stop_reason=None

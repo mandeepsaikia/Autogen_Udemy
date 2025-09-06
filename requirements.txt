@@ -1,0 +1,5 @@
+pydantic
+autogen-agentchat
+autogen-ext[openai]
+autogen-core
+autogen-ext[http-tool]
